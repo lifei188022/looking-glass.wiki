@@ -1,17 +1,10 @@
-Home
-drewpc edited this page on 29 Apr 2012 · 3 revisions
- Pages 1
-Find a Page…
-Home
-# INSTALL
- Add a custom sidebar
-Clone this wiki locally
-https://github.com/VisualizeNetworks/look.wiki.git
 A demo page is coming, but for now here's a teaser of what the software looks like:
 
-Look - A PHP Looking Glass
+![Look - A PHP Looking Glass](http://www.thedrews.net/static-img/look.png)
 
-# INSTALL
-To install this on Windows, download the official PHP binaries from here: http://windows.php.net/downloads/releases/php-5.3.11-Win32-VC9-x86.msi
+### # INSTALL
+To install this on Windows, download the official PHP binaries from here:
+[http://windows.php.net/downloads/releases/php-5.3.11-Win32-VC9-x86.msi](http://windows.php.net/downloads/releases/php-5.3.11-Win32-VC9-x86.msi)
 
-And make sure to get the SSH2 libraries from here: http://downloads.php.net/pierre/php_ssh2-0.11.2-5.3-vc9-x86.zip
+And make sure to get the SSH2 libraries from here:
+[http://downloads.php.net/pierre/php_ssh2-0.11.2-5.3-vc9-x86.zip](http://downloads.php.net/pierre/php_ssh2-0.11.2-5.3-vc9-x86.zip)
